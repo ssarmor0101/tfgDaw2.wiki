@@ -1,6 +1,6 @@
 # Modelo entidad relacion de la base de datos
 
-![DiagramaTFG](https://github.com/user-attachments/assets/8ed361d9-1b17-49d2-82c6-abc46f2eaceb)
+![DiagramaTFG](https://github.com/user-attachments/assets/ccaf5af0-6e4d-43ca-aaa5-dffe05cf0ea5)
 
 ## Tablas
 
