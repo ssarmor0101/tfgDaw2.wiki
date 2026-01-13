@@ -27,5 +27,10 @@ El sistema de autenticación se basa en:
 
 - JWT (JSON Web Token) para la gestión de sesiones seguras y la validación de usuarios
 
+## CSS
+El maquetado y personalizacion de la web se basa en:
+
+- [Tailwind](https://tailwindcss.com/)
+
 ## Gestión de imágenes (opcional)
 La aplicación puede incluir un sistema de gestión de imágenes que contemple la subida, almacenamiento y renderizado de archivos.
